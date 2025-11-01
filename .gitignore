@@ -1,0 +1,15 @@
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.slxc
+*.mex*
+
+# Generated figures and summary data (created by running the script)
+plots/*.png
+plots/*.csv
+
+# Editor / operating system
+.DS_Store
+Thumbs.db
+.vscode/
