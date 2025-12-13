@@ -3,7 +3,7 @@
 A MATLAB simulation exploring how replay strength, replay selection, replay timing, and nap duration affect the recall of randomly generated binary memory patterns.
 
 **Project type:** Computational / simulation-based science fair project  
-**Primary script:** `SleepMemoryReplay_ScienceFairBoard_G0toG5.m`  
+**Primary script:** `matlab/SleepMemoryReplay_ScienceFairBoard_G0toG5.m`  
 **Outputs:** Six figures (G0–G5) and summary CSV files in `plots/`
 
 ## Research question
@@ -33,7 +33,7 @@ How do changes in simulated sleep-dependent memory replay affect memory-pattern 
 3. Run:
 
    ```matlab
-   SleepMemoryReplay_ScienceFairBoard_G0toG5
+   matlab/SleepMemoryReplay_ScienceFairBoard_G0toG5
    ```
 
 4. The script creates a `plots/` folder containing PNG figures and CSV summaries.
@@ -72,7 +72,8 @@ The team reports that the broader research work began in 2025. The exact day-by-
 
 ## Repository contents
 
-- `SleepMemoryReplay_ScienceFairBoard_G0toG5.m` — main MATLAB simulation.
+- `matlab/SleepMemoryReplay_ScienceFairBoard_G0toG5.m` — main MATLAB simulation.
+- `plots/README.md` — instructions for generated graph and CSV outputs.
 - `MODEL_ASSUMPTIONS.md` — explanation of the model's assumptions and limitations.
 - `STATISTICAL_ANALYSIS.md` — description of the statistical summaries actually produced by the script.
 - `PROJECT_TIMELINE.md` — retrospective, team-reported project timeline.
