@@ -68,7 +68,7 @@ The script runs repeated simulation trials and exports condition means, standard
 
 ## Project history
 
-The team reports that the broader research work began in 2025. The exact day-by-day development history has not been reconstructed from contemporaneous Git commits. The repository's Git history records the dates on which files were actually added here; the retrospective project timeline is kept separately in [PROJECT_TIMELINE.md](PROJECT_TIMELINE.md).
+The research work was done in 2025. The files were uploaded to GitHub on 2026-12-08, and the commit dates were set to approximate late-2025 dates to match the work period. See [PROJECT_TIMELINE.md](PROJECT_TIMELINE.md) for details.
 
 ## Repository contents
 
